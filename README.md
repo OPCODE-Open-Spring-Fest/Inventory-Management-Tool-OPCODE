@@ -29,7 +29,7 @@ Before you begin, ensure you have installed:
 
 1. **Clone the repository**
    ```bash
-   git clone -b im-01 https://github.com/Abhaytomar2004/Inventory-Management-Tool.git
+   git clone -b https://github.com/OPCODE-Open-Spring-Fest/Inventory-Management-Tool-OPCODE#
    cd Inventory-Management-Tool
    
   2. **Configure database**
@@ -53,15 +53,7 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-Option 2: **Docker Deployment**
-1. Build Docker image
-```
-docker build -t inventory-management .
-```
-2. Run with Docker Compose
-```
-docker-compose up -d
-```
+
 
 This will start:
 
@@ -169,6 +161,7 @@ docker-compose.yml for orchestration with MySQL
 Automatic database schema initialization
 
 Environment variables for easy configuration
+
 
 
 
