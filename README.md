@@ -45,6 +45,12 @@ spring.datasource.username=your_username
 
 spring.datasource.password=your_password
 
+🌏 Docker Hub Image
+
+You can directly pull and run the pre-built image from Docker Hub:
+
+docker pull atulsingh17/opcode-inventorymanagement:1.0
+docker run -p 8080:8082 atulsingh17/opcode-inventorymanagement:1.0
 
 3. **Build and run**
  ```bash
